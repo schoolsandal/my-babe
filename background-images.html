@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Images</title>
+<link rel="stylesheet" type="text/css" href="background-images.css">
+
+</head>
+<body>
+
+    <div id="mainContainer">
+        <h1>Background Images, Amigos!</h1>
+
+        <h2>Properties</h2>
+
+    <p>There are a few different background properties</p>
+
+    <dl>
+        <dt>background-image</dt>
+        <dd>
+            This property is the location of the images itself, for example:
+            <code>h1 {background-image: url ('http://website.com/img/background';) } </code>
+
+            <br>
+            or
+            <br><br>
+
+            <code>h1 {background-image:
+                url (images/background.jpg):} </code>
+        </dd>
+    </dl>
+
+    <dl>
+<dt>background-repeat</dt>
+<dd>
+This is how all of the images will  repeat. The value can be any of the following:
+
+<br><br>
+<code>background-repeat: repeat;</code>
+<p>This repeats on both the X and Y axis, and will essentially tile the images across the entire beckground.</p>
+
+<br>
+<code>background-repeat: repeat-x;</code>
+<p>This repeats the brackground no the X axis, or horizontally.</p>
+
+<br>
+<code>background-repeat: repeat-y;</code>
+<p>This repeats the brackground no the Y axis, or vertically.</p>
+
+<br>
+<code>background-repeat: no-repeat;</code>
+<p>This shows the images only once, without repeating.</p>
+</dd>
+
+<dt>background-position</dt>
+<dd>
+    This is the actual position of the of the background within the container. This values can be:
+    <code>background-position: top;</code>
+     <code>background-position: right;</code>
+      <code>background-position: bottom;</code>
+</dd>
+    </dl>
+
+    <!--END Documentation-->
+
+    <h2>Examples</h2>
+
+    <divid="background-1" class="background-example">
+Background Image, repeated </div>
+
+ <divid="background-2" class="background-example">
+Background Color </div>
+
+ <divid="background-3" class="background-example">
+Background Image, positioned, no repeating </div>
+
+ <divid="background-1" class="background-example">
+Background Image, positioned, repeating on X axis
+    </div>
+
+    </div><!--endContainer-->
+    
+</body>
+</html>
